@@ -39,7 +39,8 @@ Manager). This is called UIPI. Claude has to ask you to do those steps.
 | `done` | Hides the red ring when the task is finished |
 
 Coordinates are always given **in the screenshot's own pixel space, together with the same
-`monitor` index**. The server converts them to physical pixels. Negative monitor positions and\nportrait monitors work, and the process is per-monitor DPI aware (v2).
+`monitor` index**. The server converts them to physical pixels. Negative monitor positions and
+portrait monitors work, and the process is per-monitor DPI aware (v2).
 
 ## Install
 
